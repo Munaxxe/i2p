@@ -15,9 +15,6 @@ const CONFIG = {
   // off for visitors whose device has "reduce motion" enabled.
   RESPECT_REDUCED_MOTION: false,
 
-  // Launch moment: 1 Jan 2027 00:00:00 in Africa/Harare (CAT = UTC+2, no DST).
-  // The explicit offset makes it correct in every visitor's time zone.
-  LAUNCH_ISO: "2027-01-01T00:00:00+02:00",
 };
 
 /* ---------------------------------------------------------
@@ -171,28 +168,6 @@ const Theme = (() => {
     const logo = $(".brand");
     if (logo) logo.focus({ preventScroll: true });
   });
-})();
-
-/* ---------------------------------------------------------
-   Mini countdown (calculated live from CONFIG.LAUNCH_ISO)
-   --------------------------------------------------------- */
-(() => {
-  const target = new Date(CONFIG.LAUNCH_ISO).getTime();
-  const box = $("#miniCd");
-  const d = $("#cdDays"), h = $("#cdHours"), m = $("#cdMins"), s = $("#cdSecs");
-  const pad = (n) => String(n).padStart(2, "0");
-  let id;
-  function tick() {
-    const diff = target - Date.now();
-    if (diff <= 0) { box.classList.add("is-launched"); clearInterval(id); return; }
-    const secs = Math.floor(diff / 1000);
-    d.textContent = Math.floor(secs / 86400);
-    h.textContent = pad(Math.floor((secs % 86400) / 3600));
-    m.textContent = pad(Math.floor((secs % 3600) / 60));
-    s.textContent = pad(secs % 60);
-  }
-  tick();
-  id = setInterval(tick, 1000);
 })();
 
 /* ---------------------------------------------------------
