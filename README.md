@@ -2,9 +2,9 @@
 
 **i2P** is an AI-powered engineering platform that helps people turn an engineering idea into a realistic prototype: a 3D visualisation, circuit design, component list and starter code.
 
-This repository contains the **pre-launch website** for i2P. It introduces the product, shows how it works through an interactive walkthrough, counts down to launch and collects sign-ups for a waiting list.
+This repository contains the **pre-launch website** for i2P. It introduces the product, shows how it works through an interactive walkthrough, announces the launch year and collects sign-ups for a waiting list.
 
-> **Official launch:** 1 January 2027
+> **Launching in 2027**
 
 ---
 
@@ -14,7 +14,6 @@ This repository contains the **pre-launch website** for i2P. It introduces the p
 - **Interactive hero** with Idea, Concept and Prototype views and an animated headline
 - **How It Works walkthrough** in five clickable stages, with technical drawings that can be enlarged
 - **One plain-English example** followed from idea to finished device
-- **Live launch countdown** to 1 January 2027, 00:00 (Africa/Harare, UTC+2), calculated in the browser
 - **Waiting list form** with validation, loading and success/error messages and duplicate-email protection
 - **Dark, light and system themes**, remembered between visits
 - **Fully responsive**, with a mobile menu, eased scrolling and a back-to-top button
@@ -95,7 +94,6 @@ Settings are in the `CONFIG` block at the top of `script.js`:
 | Setting | Purpose |
 | --- | --- |
 | `APPS_SCRIPT_URL` | Web App URL of the deployed Google Apps Script that stores waiting-list sign-ups |
-| `LAUNCH_ISO` | Launch date and time, with an explicit time zone offset |
 | `RESPECT_REDUCED_MOTION` | Whether to switch off animations for visitors who request reduced motion |
 
 Until `APPS_SCRIPT_URL` is set, the form tells visitors that sign-ups are not being saved yet rather than pretending they were.
