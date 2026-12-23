@@ -123,20 +123,6 @@ p { margin: 0 0 1em; }
 .tw .tw-text { grid-area: 1 / 1; white-space: nowrap; }
 .tw.typing .tw-text::after { content: ""; display: inline-block; width: .07em; height: .85em; margin-left: .06em; background: var(--brand); vertical-align: -.06em; animation: blink 1s steps(2) infinite; }
 
-/* Mini countdown */
-.mini-cd { display: inline-block; padding: 14px 16px; border: 1px solid var(--border); border-radius: 16px; background: var(--surface); }
-.mini-pre { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
-.mini-label { font-family: var(--display); font-weight: 700; font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; color: var(--text-dim); }
-.mini-boxes { display: flex; gap: 8px; }
-.mini-box { min-width: 58px; padding: 8px 6px 6px; text-align: center; border-radius: 10px; background: var(--bg); border: 1px solid var(--border); }
-.mini-box b { display: block; font-family: var(--font); font-weight: 700; font-size: 1.35rem; line-height: 1.1; color: var(--brand); font-variant-numeric: tabular-nums; }
-.mini-box i { font-style: normal; font-weight: 700; font-size: .66rem; text-transform: uppercase; letter-spacing: .1em; color: var(--text-dim); }
-.mini-launched { display: none; max-width: 440px; }
-.mini-launched b { display: block; font-size: 1.6rem; color: var(--brand); }
-.mini-launched span { color: var(--text-dim); font-size: .92rem; }
-.mini-cd.is-launched .mini-pre { display: none; }
-.mini-cd.is-launched .mini-launched { display: block; }
-
 /* Blueprint screen (shared) */
 .screen { position: relative; aspect-ratio: 16 / 10; background: var(--blueprint); border-radius: 14px; overflow: hidden; border: 1px solid var(--border); }
 .screen img, .morph-stage img { width: 100%; height: 100%; object-fit: contain; }
@@ -282,7 +268,6 @@ p { margin: 0 0 1em; }
   .idea-card { padding: 6% 7%; gap: 8px; }
   .idea-text { font-size: .98rem; min-height: 0; }
   .idea-note { font-size: .7rem; }
-  .mini-box { min-width: 52px; }
   .hero-cta .btn { flex: 1 1 100%; }
   .hero h1 { font-size: 2.5rem; }
 }
