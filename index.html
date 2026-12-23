@@ -15,8 +15,9 @@
 
   <!-- Primary meta -->
   <title>i2P | From Idea to Prototype. Launching in 2027</title>
-  <meta name="description" content="i2P is an AI-powered engineering platform that turns your idea into a realistic prototype, circuit design, component list and starter code. Launching in 2027. Join the waiting list.">
-  <meta name="author" content="Munaxxe">
+  <meta name="description" content="i2P turns electronics ideas into prototypes, circuit designs, component lists and code. Built in Zimbabwe by Munashe Walter Jojo (Munaxxe). Launching in 2027.">
+  <meta name="author" content="Munashe Walter Jojo (Munaxxe)">
+  <meta name="keywords" content="i2P, Idea to Prototype, Munashe Jojo, Munashe Walter Jojo, Munaxxe, electronics website, electronics prototyping, circuit design, PCB design, IoT, Electronics Engineer Harare, Electronics Engineer Zimbabwe">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <link rel="canonical" href="https://i2p.co.zw/">
   <meta name="theme-color" content="#000000">
@@ -52,7 +53,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=9">
   <link rel="preload" as="image" href="assets/logo-dark.png" media="(prefers-color-scheme: dark)">
 
   <!-- Structured data (schema.org) -->
@@ -74,13 +75,16 @@
       },
       "image": "https://i2p.co.zw/assets/og-image.png",
       "founder": {
-        "@type": "Organization",
-        "name": "Munaxxe",
-        "url": "https://munaxxe.co.zw"
-      },
-      "sameAs": [
-        "https://munaxxe.co.zw"
-      ]
+        "@type": "Person",
+        "@id": "https://munaxxe.co.zw/#person",
+        "name": "Munashe Walter Jojo",
+        "alternateName": ["Munashe Jojo", "Munaxxe"],
+        "jobTitle": "Electronics Engineer",
+        "url": "https://munaxxe.co.zw",
+        "address": { "@type": "PostalAddress", "addressLocality": "Harare", "addressCountry": "ZW" },
+        "knowsAbout": ["Electronics design", "Embedded systems", "Internet of Things", "PCB design", "Prototyping"],
+        "sameAs": ["https://munaxxe.co.zw", "https://www.linkedin.com/in/munashe-walter-jojo"]
+      }
     },
     {
       "@type": "WebSite",
@@ -198,7 +202,7 @@
     </div>
 
     <div class="hero-copy">
-      <span class="pill"><span class="dot"></span> Launching in 2027</span>
+      <span class="launch-tag"><svg class="trace" viewBox="0 0 64 24" width="64" height="24" aria-hidden="true"><path class="wire" pathLength="100" d="M6 18H20L32 6H56"/><path class="signal" pathLength="100" d="M6 18H20L32 6H56"/><circle class="pad" cx="6" cy="18" r="3.5"/><circle class="pad end" cx="56" cy="6" r="4"/></svg><span>Launching in <b>2027</b></span></span>
       <h1 aria-label="From Idea to Prototype.">From Idea<br>to <span class="accent tw" id="heroTyped" data-text="Prototype."><span class="tw-text">Prototype.</span></span></h1>
       <p class="lead">Transform your engineering ideas into realistic prototypes, circuit designs, component lists and starter code.</p>
 
@@ -399,6 +403,6 @@
 </div>
 
 <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
-<script src="script.js?v=6"></script>
+<script src="script.js?v=7"></script>
 </body>
 </html>
